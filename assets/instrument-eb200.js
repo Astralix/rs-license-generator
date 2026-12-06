@@ -1,14 +1,6 @@
 // DISCLAIMER - FOR EDUCATIONAL PURPOSES ONLY.
 // This code may only be used to restore a software option on a unit that
-// carries the R&S option stickers proving the option was legally purchased
-// and installed, but whose stored code was lost - for example because the
-// backup battery went flat or the CPU board had to be replaced during repair.
-// Any other use is neither intended nor condoned and may be illegal.
-//
-// EB200 miniport receiver option keys.
-// Inverse of the native option check in the EB200 firmware (EB200P1P.elf,
-// routines f8110d64 serial selection, f8110d18 permutation, f8110e58 check).
-// See references/EB200 for the C validator and generator this was ported from.
+// carries the R&S option stickers and paperwork proving the option was legally purchased.
 
 const EB200_PERMUTATION = [
     [16, 6, 4, 8, 13, 18, 1, 3, 9, 2, 10, 11, 19, 5, 21, 14, 7, 20, 17, 23, 12, 15, 0, 22],
